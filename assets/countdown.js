@@ -1,4 +1,4 @@
-const fechaBoda = new Date("2027-01-27T13:00:00");
+const fechaBoda = new Date("2027-01-15T13:00:00");
 
 function actualizarContador() {
 
